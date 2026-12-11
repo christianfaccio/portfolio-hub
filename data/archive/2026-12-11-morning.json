@@ -1,0 +1,1178 @@
+{
+ "generated_at": "2026-12-11T11:01:12+00:00",
+ "edition": "morning",
+ "sections": [
+  {
+   "id": "holdings",
+   "title": "My Holdings",
+   "description": "News on the companies, ETFs and funds in my portfolio.",
+   "topics": []
+  },
+  {
+   "id": "macro",
+   "title": "Macro & Central Banks",
+   "description": "Rates, inflation, growth and the decisions that move every asset.",
+   "topics": [
+    {
+     "name": "Federal Reserve",
+     "tag": "FED",
+     "articles": [
+      {
+       "title": "Wall Street Takes a Hit as AI Funding Fears, Fed Hike Rattle Market",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX0FkNHhVQXlTWEZIQmUzNWttSk9oOHk5MDNTZkF3MEhOd0Y0WERESmplR1k1cE5kWUViQ3B6Q1J1eGptaHVHeWlGWkFHbm5Fa2Z0aXNxNjhwYjVXeDVDemVudWllY3dzRG00YTc4RzYyUVUxTTJGMm82ZlJ3R1Bpa1JzQnBOOFhXZ2NkbDdRSlo2Vkg4ZVNQYWozS3RTOEdMZlRZWVNPeXhvNTVsZDRxYw?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-11T10:55:54+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
+       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-11T10:11:24+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Borse: pesano Fed, timori Ai e inflazione Usa. A Wall Street DJ -3,1%, Nasdaq -3%. Milano (-1,3%) giù con banche e lusso",
+       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNckp4U0FOU2Z2Vlp2b0JISVB6dS03THlHOV95RnBVYXBBVmhhMVI2RTJRUDFHTlZvUTJPTzB4cG1jVHZlTk9iSUNRLWRjd01NbkJnVzBFX0JILVJDVWsxcmRzYmFxSUVLLXhrSWFSOG0zd1JwcW1GVGxVdHlSVHE4blBqeThKTEZhcFdXSVJYOV9wRmVRVndUQ3hJdFpuQ3FUTEE?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-11T09:25:19+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDd3THFTOGRnUEhHVlctalVzalo1VmZ4a2gzSWlOajNyRU11QU0xckVmTm9OdXZBY2FicGlndEJ5bDhfYmFxVVFxb1NWVlJrTThkSjhJMGxBQnlTblVQMVV2eXNfZWVqX3dYTnJSdk9vYWZONC1oalYzUTlvTDNMS2JSWmU0Y3FkZDY2bHpQRFFyTEw2REw0ZmNDZnhGeG8?oc=5",
+       "source": "Yahoo Finance",
+       "published": "2026-12-11T09:25:02+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Wall Street tumbles after Fed rate hike",
+       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOXZsZkI4cGw0U3pIVFdybE1aWXJETEFvWHNyV1gtS0g0NHR2STdGYVA5V2pVaXlwVzI1UThkZUp3Z0Q4U3B0UGdDS0NWdzBHNnNvZkNPbFU2LW9YMHlWemRFcE5FMU1aQ1lIeTlCZ0lveExsR2h4MVNwMjBCb0czUzdSUEZWZmJZYVc2Uk5Sc0I0Zw?oc=5",
+       "source": "The Arkansas Democrat-Gazette",
+       "published": "2026-12-11T09:17:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "UBS sees further Fed tightening in 2027 as inflation pressures persist",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-11T09:10:23+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Stati Uniti, Trump contro la Fed: \"Aumento tassi interesse danneggia il Paese\"",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTl2czlyaUd1dHRabWROQVd5bG1JeXJORXpPYzczbnVIMEhZeHdVQTBnOG5SVURnS3FvUEFxMEhLcjhqRHVpeko1WXZlTjZIcFU0ZFo2M2VTd3Z4dmZlamZvWWMxSEphcXR0QkpCZ2MyblN2TXJfYU5xQnAxSE5SUm4wcFJxR2dHRjBXMjhfVXZQSksyM25ES0ZtSDI2bkFzMlFvanZvc1pCZHRTRVNrM3FDbndpSmhNazNKdGIyOA?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-10T21:56:37+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Trump contro la Fed: «L'aumento dei tassi d'interesse danneggia il Paese»",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONnJFSUxVSzhaZFBGVEVVM1dpTDFqRzF5a2gxdmdwV2VIVUF1VHcxLVBQWVMzaXZrWnVQZ1g1ZHgwbzVHVjFWYmxnV2tIa2JhQndSS01qcnNKTl9xelNFdWdjWnZDNHV6MDNITUpvT1JGTUFPbE9Pa240NDF0cWVya2pXVUxaNmNIV1FNOFhWUG1VcjNDZGFrV2Q1aGdEM0t6T2J1OUtxcVhPa2pxZlJOc2s1UEJmUnhqNVlUTDI3Q1doVE9UdEVhak1MNmdsdmF1ekpTUjdWT2NjZw?oc=5",
+       "source": "Corriere della Sera",
+       "published": "2026-12-10T15:55:24+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Titoli di Stato stabili dopo Fed",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjY4UUwya1l2S0NZaGwzSTMwRzdyRm5JSmJhQ0lfejV2Z0VlMHhvQ0ZyVkIyb1RaRW1zSl8zNmxlbDAwMGNhTzNfN0w0NU1PUUs4SEJ2SVlkQ2N3VVJhVVVnZHhGUHZTYjZsS0cyT0dydXphOGNMd0dZeEl5MWFGYWtlTzR4cXhRa1ZCaU9SQ3lZR2xVMDFram8wUDcyNDBMbjZZ?oc=5",
+       "source": "Milano Finanza",
+       "published": "2026-12-10T15:00:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "La Bce dopo la Fed: tra una settimana rialzo dei tassi di interesse",
+       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQV9kOFpwa3FWaWJhNG9MWHU1VUcta3NMbWxOX1hDSE9zR05KMnczY3F0eC0wcFk0WnVnSlMyM1lZNHV6YzREUnAtRmgzVGhnVE8tRUF2eTdzdTNBZjRFejBXTUlsb0lNc0xqSHJUZUJPZHRJSElGWTJtNFE0bEtMT1pTdmZuNXhYZlRscFBJSzVFTzQxdnpWbWFn?oc=5",
+       "source": "La Stampa",
+       "published": "2026-12-10T10:15:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "European Central Bank",
+     "tag": "ECB",
+     "articles": [
+      {
+       "title": "European Central Bank still expected to raise rates to 3% with final hike in March 2027 - Nordea",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTndoaDFUdVhNanhLU3llMnVxajV5MVQ0cklUdlpUeW0zcy00alhHRGh1TnRQN0t1aTJ4NHVyMnFYWU54UkRVZ0lFa25JeDZoQ3lFT3laUmxKdzk4OTE4RnNNWmNvR2wzLVdFd0Joa1dZZ3JrU1h1bXF4ZTV6Sy1VTnFJQ1pPRXFZY01MX1BKYjNJTU9GYjJBc0JodXVOcEJUcnIyak11QWRwUjZGc1FjTHVGY3AxUU02WGhQVGpCWTBmMDJ1V1ctQ0xFQUFkNjRkelFCQ09BZ29jdw?oc=5",
+       "source": "www.tmgm.com",
+       "published": "2026-12-11T10:26:01+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "European Central Bank: Final hike to 3% still expected in March 2027 - Nordea",
+       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHM3bFBNa2FhUnNrSVFvQVdHMlhQTzRXR2R4d05lWGFBNnpmNHNLWFhhZncwUXFyVnBFUEs0TzZwVklab3dLanBuekJTSFNqSXNSWkkwSTZlZ1VyeW1SSENkbFdISDZLMy1zR2NEQjBNWWNzb2pNeHlVX0JhQnNhbjRrNlR6akF2Q1hLQVhGZmNvb0xIOFMwckpzRWpIZmxTVi1oTjdBVnhkcEQwNkdpSlNEWk5OQTQ?oc=5",
+       "source": "FXStreet",
+       "published": "2026-12-11T10:05:16+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Mutui, verso un nuovo rialzo dei tassi Bce: ecco di quanto",
+       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVHRuSC1mQmhEUFp6cm10V1llWU9EbmRCYjRaajhrNTRFWkdEUmstR1l3Q0JIbzloTHdYdEc2Yms3QUplUVdFMHR5NFZYeUlKNlpPZGFETGVDaFp3aGV0ZWY3UDh0eXJuZ1FhMEh4QndNS1VyQzRTZXZkblNkMng0YXE5WEVhbmstdWphbkY3bFM1VWhSUy1LU2tmRDF5TE9zRmdZaWYzTDd0SmpMMndlekZxSzZKZ2tIeFZqT3lPcmlreENBYmc?oc=5",
+       "source": "Agenzia Dire",
+       "published": "2026-12-11T09:57:44+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Economists Extend ECB Hike Predictions Into 2027 on Price Risks",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ1o0TnNTNlVXcGhkRzR4Z3R6TVBqZno1QThxMUstYVBoa2syR2ZKTmNhelB2REx4VVJmOGNiN1ZsamlFeUNJQlRBcDh3Z0QtSWdrUFN3MFhlU2JKT3RMQ3l4dDc1b3J6a1dRWUVqbno3TW1lS1l3SXpaLUkxOHpGRzU2T3pBWlkyZGhaNlFJbWZPOXNyXzBSYzhFTVFRRFlLTFVGWkUxTVJjTUJURUNBa2lnb0M?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-11T05:15:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Inflation in the Supply-Shock Era Pushes Central Banks to Hike Rates",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWk5YS2dxWFNQRFJ2NWxmaDA4dVVReUhnV3ctNVNKUUMzZ3ROUVRPa3hKYW9qZnR0YmtFTDNabXJwRWxtYngtSXU2d3lYVmtBZXhVN1c5dGRDeW9ndV9MT2tuS2VzZmJ4czMtSThST1VOMU1HaVd1Ty01NGJreHFnVWdHaGI1dG55VnBGNTl6eWxpQ3Q3QzZWVG5qQTVfa3JBRGx6bmh4SWhheWRHNkcyNFBrUEVWaHhC?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-10T22:00:03+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Tassi Bce, la rotta di de Cos. Le differenze con Warsh sulla forward guidance",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSThKdFZpR1BPckJQTkdTdnh0NWNOUDQyT2k0d3N0NG9wWUhXSDh1WW52WWE2bXpXdm5zdVJMd083ek5yZnBjUGlNYURIY1RLQk5uWGVnR3hRNDhxcV84cVVTenEzSURUcEVNRldWbUozTGd2SXV3Wmc0NllkdEc0dnRpR1BIQ3V1NGpPbWh3QktNVVdkN01rNGhkRDQxejVMa3dad2ozUE1Wa25BU3RrdjdJYVdWUTlxenpnang1Z0taZkVjTjZj?oc=5",
+       "source": "Milano Finanza",
+       "published": "2026-12-10T16:00:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "ECB Staff Ask If Lagarde Disclosed Talks Over Her Switch to WEF",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa0RRR1NiWVJUNzhrd0JYSGphZUQwXzJ0M3lLb0dzTG9NRnU5MWxQU3B5TUdJbUY0d0VZZy0zcmMzRVViWHAxdVZQN2dBem9tWEMteFhkQ3Y3dnJrMXE4bWJ5VUN2Rlp0ejNLZ1RZRVVtVThHMkNsMi1wczFScHRCNldnZjZ1dF84ZHVubndNYjZXX3FzUjBrWjZHWlRhUUItcDRWclJySDh5UmZPVzNoeDkzWkk?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-10T11:59:52+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "MARKET DRIVER: Bce alzerà tassi a dicembre con approccio prudente (Aegon AM)",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaHRwYlBVQWJITEhWY2dFZ3NtUWlCNGZCVWlrbWh5bjJ1aWV3bTFYdWh6RnpyT1pnbUVvMkVjbm84TW1neTh5al9OYmVRTU9Da1B4RDhaM0VrWGU0cHF2SndXU2NjZ3FQNTFUTmYxQjVicGs3UEUyTU5hcjEzNXIzbU1kdHUxXzNFdFBUS3JIY1BlQngzR2FFc0NURDI4b0VmcmxvNktkdXJ2bDdqWnE5MzlEcl9IekxmZk5pZTZnS2d1VE1nQWRoUzNpOWNqYjlLWkh5Ug?oc=5",
+       "source": "Milano Finanza",
+       "published": "2026-12-10T11:48:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Frank Elderson: Interview with Milano Finanza",
+       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+       "source": "ECB - European Central Bank",
+       "published": "2026-12-10T07:00:00+00:00",
+       "lang": "",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Bce, Tinagli \"Anni difficili, ma obiettivi raggiunti\"",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDZwSE9CcHkxRVdOYjJYcURvMXo5RG1zUUZsSXBab3owc1RYZDJCQXlKTEh1MUV1Tmw4aDV3a3lpT19VRDNPc2dGc3pCMW9wc1F1Vy1NRjdmdlBsUUFGZ0lJdDh5d1RBNUtZeWF4QjJhU1gtNUNDNHdKeGdzOTVMcXlQTi1vdWV2UnJIbFpVUllCcW1lMkVRZUpVNWd5cld4YUp5dkNyVQ?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-10T00:13:25+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "Other Central Banks",
+     "tag": "CB",
+     "articles": [
+      {
+       "title": "Banca centrale europea: Nordea continua a prevedere un ultimo rialzo al 3% a marzo 2027",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUVl0Sk1jVmtuaHhvc1pRUk9rUWdLTF9lNDE4SkNOX2NTeFV2Q2pfZ2tfeHFWdFpyaVJ4TVZ2dVlJZlpxbDd5ODU5R2dibEl4cWt0eUc4b2hpcjFNUGFkRlN5RWdMd0tVWS0yZGFKbjUtem43QWhIV3l0SnYzbERlSUdXZkJ5V0E0WjQwS3JkTFhPUzM4b1lzOEg3amNwX0tIOHBBcnF0R2tZUFEycm9INHZsZFBPMjJaUG1iMl9Gdmk4WUlNNFhpSkNDenJ4Y01yTkJ4Y2RB?oc=5",
+       "source": "www.tmgm.com",
+       "published": "2026-12-11T10:11:53+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "UK Gilts to Stay Under Pressure Despite Weak GDP Data",
+       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV1B6NmJpbThBNHBJSjNwNW9Rb29Mb21PZDlVYkRmdFhLT0lpeHBDX19vYlVYZ0FHanBsQ0NCWGF4OXNtaFJGak03MVZaVmhyVkhvendwb2dXN2NRYUZQRWJsTkhidThiWnNscTZQdmZtdExCS01mVmM5b0ZCT1ZrMHRrYVpDa3RCREwzNk5OMnZuNzMtVXZMQ19NQlJCXzN6RHg2bGZLdEFKUG8?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-11T08:07:39+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "The days of BOJ's 'magic' guidance for markets may be numbered",
+       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRl9LNGJIOGp3UnM2dlc2V0V3bUIxMXJUenJhWEc5c3loLUJWQjVSQlQ0elZpQWNNejNkeDBBdGRVYnd1RmVPWlluN0JDMHhxZUdPZEFlTG0wTm43VGJFVHRJb05Qc3hSMHJONXpQYVhzN0FZY20xRDdrWk9PUEM2Q3BZa0psNEVLVjZpd2xlWXhPUnNFM1VueEJEUU9mNU5IMFNrNmN3?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-11T07:38:12+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Standard Chartered says Bank of England to raise interest rates next week",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcngwQlFwTDB3aER4anZrMzd4cXlOYVRBSXZwdGhmT1daVEwtRFdQTVE5ZVNNR3gxWU1fNF9zOE44cl92aTlJSktyR0hDWkVPaGlpZWxTeUl1ckxBdlF3OUtjbGRLRGFwTXRoYjZRdzdNLXFtR2RjdmVqT0xhVVdTc0VmYTdmZUxqZ1JmelhBcHh5WFRUSno3NVZlUnJMcThia3ZGTkZlZGhiM1F3QTdobVp5UGdFUmRUaHc?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-11T05:55:29+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "BOJ Watchers Expect Rate Hikes in Both December and March",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2VtZmxKNW1VNjVNM1lEaENhb3BxUi02TVFIZ0JHaFZ6RVBxdzRTN3d6WkxhdUxKdjFXVm9xaFNkdVdaR0paMXZMb1pUaWRvTVV1TkFaczMwdExxWE9HT0lsa0F2N0ZvbjQyNUVXSno5OVF0RWI4akZOb21iTGltdkhYOWpFQVQzZDl0b2FyVF9YaXNJVHdTZFIya0hUMUVVUk50QzRSZFcwYTNK?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-10T21:00:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Deutsche Bank: la Banca centrale europea aumenterà i tassi nella riunione di dicembre",
+       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWDNuT1hhbHNDMVlGMXRxdy1MRktsaXNwTU9uT1RPcmluYmU0VllwLU5uMzlMYTNoUDI3TXVfMl9PQWljQzNJMXd1VHU1OFdTem9oeWZQNFZNd1c1c3JRMS1ibWNjQTFGREY0ejdtZUR5OGJEZ3hRTUNqdXBOdjZCQ21ZcHBmeWs2R1AtQXh3Wk9hZU55djhOeWpneXcyWjltcUQ2N2hVZEs5RmhTV1JPN01Ud2VOd0Vab2JHTVFDYlNQSjJmbWRNSjgzdjFmbllWbDVEUjNR?oc=5",
+       "source": "MarketScreener Italia",
+       "published": "2026-12-10T17:22:14+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Giappone, prezzi alla produzione in aumento del 7,7%: la Bank of Japan verso un nuovo rialzo dei tassi",
+       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZEpRWVNndk1MQzcyTkh2WEhqVWxkS1FXQngtZXFTdXdtZ21iTWxzc2hzSUtLNmR1UDBGc0lXdW1FdGlKVnRRR0lxaXAwUzRMWE9iYWZ6ME0wblpsVWFwdzRhZjlGU3A4YnZPV0tiVDFScTA4RTZQakxMcUxpbXNOZHJ3UnMtVG11cC04WDk0YTMxSnM5c1l0U2dMQjRNZUY3VEpzNlQzaWRMejQ2dHJXMGxlVE1Sc3h5RlVtdzJyNXR1eU1rOWllOWRkV05MMXNCSlVIMm94UmdKdkRfQkNhdWFGcEdvMXZiWjFIUWhVSkxNNm5lLWdBLQ?oc=5",
+       "source": "Traderlink",
+       "published": "2026-12-10T17:08:04+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Tassi UK, cresce l'incertezza: la BoE davanti a un bivio",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHVlejU1ZFN4RmpQaVBsSmQ4b2VfcndRb3Ezd0RRcXdKWmExQ1RVcU11dFU1NmdSNVZCVG1sUzBuT2h5b0hKRkM3THhaUmJfaEdCN1ZmNEtOSVhGVGtoM1NQLVdfQWljZjJMZmp1TUx1eHV5RUpzbEFLbmJuRTdXYXAxS2ZNZzZwSHpUTUktbm00b25FY0VtVUNVQWNFQzdmY1ZSQ2d6MA?oc=5",
+       "source": "la Repubblica",
+       "published": "2026-12-10T15:20:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "BoE to hold rates at 4.00% on December 17, says narrow majority of economists: Reuters poll",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQREd4SGhUZXEzaWRiLU1ZX0lpRUx1NGF1aUlDVGU1YkhjMDdtVE1WUjluMEFCWmdtaDg5ckFCWHFGMmVlRmVoakJIZ2NCVW1XTGZTeE9rNEVQamJDR1FHaHM2SHl6Qkx0dXJHSldUVGdHeFhRMHRZTC1yUlR5aDVSa3ZsaGV6cktLeXFhNnF4bW9JNENsUkZyR3Zpa3ZPcS1maGJOMF8zMA?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-10T14:48:51+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Brasile, la Banca centrale mantiene i tassi fermi al 13,75%",
+       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUkh4SFRiZ015WXp5Q0NxcDNwdG5oWF9qTUcxRFdBZjR0SG1BTGtxcnE4cEwxUnpUNUQ2cE5lSzB3b2RIVml0OU83QlhTdGZSYlVCNnQ0MEtoQ0ZNMWxhV05MV1BYS1hVX2R1aWpNem02aHpYTmJORFFRTTl0Szh6TkVBOVBMRDhLUVdacFA3SmtjR0p6cm1DeWdyLTBmV0RFN0pWempKYS04RjlINVBYVVNWTWVScThqbjhrRzNVWjlrNGJTT0JYZU1ybTA3djRkM3llX2JLbEZRWkRZZGhqV2VrS01zMEVqUzBkcW9jNFpBYUww?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-10T09:37:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "Inflation",
+     "tag": "CPI",
+     "articles": [
+      {
+       "title": "The CPI report just showed how critical the Iran war is to inflation",
+       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDVTdzdQV3J0UTNtTnUtMlN5WDdJY0F1TjItUUNwb25qNDFUTnVwcUgzc2ZJRVdPeUtiNGZmcGN4c0UxVTF6ak9rWG1zVHFObHF1Y1hyRkQ3Sk1UZXVsVkhGY21wV19KVWJBaWlNdjRGWFEyQzFSOUl4QUEzZVpUdk9VazBZUU0tVElITlItM1hSMmt1bE1XcXZ1V3VmYkZwZEZaX1hrSUtwODVreGEwYW5lUklGVTU3UFRQMnI0OGhIT0E?oc=5",
+       "source": "Yahoo Finance",
+       "published": "2026-12-11T05:02:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Americans get inflation relief — with a catch",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT1hSUEt1Q3hiaS1BQl93czJzSFFweWVZWkNTLVVSbndYQzFnbkhKdDhpbjYxWUtncmgwSEFuVG1YX2tLbmxSVTdScXY0UDc1YV9zRURnd1BVdDJFSkQ1Y3EtZW8tMlhGUUZzYkYtVjZ4eDlrUURjSEZEaE12UTRrSFVoNA?oc=5",
+       "source": "Axios",
+       "published": "2026-12-11T02:08:46+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "CPI Report Live Updates: Inflation Edges Down",
+       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLU5ubDR3ZUpVYWduQTlwMHJ0UHhMWXBxcUhVUVpKM1lLSkt6Ykxpa2hWN3dzMDVRMldVcVQzZHduMGhXdF9nWk5FSjRXN0txVmhBYTFoOGlDVlVRTDV2LW03T0V6SEUxUFp1ZkF3YkhzMWItRHVZWExMZUZGY190NHBiNVI?oc=5",
+       "source": "The New York Times",
+       "published": "2026-12-11T01:30:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Here's the inflation breakdown for November 2026 — in one chart",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZllmNTFTbE0xYmFNRFNEUWVfZ2ZMU2UyVnBNYTAzTk5FSFk1RGtFc0JFaGQ4VFpVaEh4YnFpRExoU0hLSEdXUUFuVWd0UG9WZjBoSUFWUjVlbFR3NzlDcmxEMnI4cUlSdEFheHlsM1Mtc2dHMUpabVdpUnJYRzNUTWdQQdIBiAFBVV95cUxQYUpBdUxlZlNmQnk0UUZRNFNRZksyNktXSWpVaGlMZjFWUWxYSncxUVhxdFdSUk8tYTgyTDBjZ0J2QVRVSmI1d0l6bGg1Y2pnV1o4RVVadVZzUXZDeThnbUY2ZHU0NTRmSkdjYWFfZFVZdjVLaWVwR2p0VndfbDJBT1RnYUtKLTZR?oc=5",
+       "source": "CNBC",
+       "published": "2026-12-10T16:46:10+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "US Consumer Prices Fall 0.1% on Cheaper Gas, Core Gauge Eases",
+       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVljRWlFc0NxWDQ2dGxZc2thWkExOTQ5dUd0V3MyUG45NjZYLXp5WnY3VF80WFZ6clJfQURUTTNycEVtbnUtMFIwdjdsTU5ZUUpaR0tDWXlVbU0wOFJBcGY5VGtaTFNIcWR4alkzeTlRbkgwb0hiTVFJRXNpWmdJQnFVREYyVWk4TEQ0d0w2Z09PTkdyRFgzUURIU1dqUTk4ZXo5X3hEbVJyakNZQVNj?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-10T16:43:31+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "November CPI: Inflation Sticks at 3.7% as the Fed’s Interest Rate Battle Gets Tougher",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdGtacFRJSUw0VzhlQkczQk4ySTc0LVhEOW01cVdXRWJ0SjhDODI0WDlnRnlTVi1TOTFXRWY5OWNtMVdCdWpJZC04aXoyMVhqV3kzUTJJbXZyaW5fTWhFdUxSZERUUFNUUnVCNVRpVnJOU240azR6RTYyYkFFaW51cXJBWlBVZENUSFB5aV95N1dMMHc?oc=5",
+       "source": "Yahoo Finance",
+       "published": "2026-12-10T16:43:18+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "A novembre negli Stati Uniti l’inflazione è rimasta alta, al 3,7 per cento",
+       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9kSTJpN2VxN2VwLWg4UXpmdmV6emV1aEtORGFHU1V6aUt5aUZWTDdNZXVzRXRpY0FMbUhmLXNzVUYyVkJPeU4wdkQwYXZIWXphOTc4eS03MjMxS2hNY3FfMmU2V2FCVWxFc3d0N21uOTBFcEFUQ3h0TnY2T3U?oc=5",
+       "source": "Il Post",
+       "published": "2026-12-10T14:27:32+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "L'inflazione Usa al 3,7% a novembre, prezzi calano dello 0,1% su base mensile",
+       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZl9ITTdlYWNFSl8xWk8za3dYSFFyOFlHaUJvR3dVRVZUc1VXU2FDR1NQQmVNTk5sTnZKTnliYzk1eTdHZmR1aHhNSW5lZGdkLWVYa0FHNzVtQ3QxdFRKdFZjU09PLWxXemdiY0toak9xNy1pa2xJc25XRVhpTS0wOXhDSVhTZGZkclZyb1VfcVBGQlF5RDlnMHpEYkJyTGFyRzFSRVJsVHBwRU9oaW9QZWNaRWxUUllJLUhqSlJSY21XclhQYWVFR21MeGNzNDBWVUF4R1hlcklsWmVDcml5MnVqQmZBMndNd21TUm5CSS03dXQtVm81bk1GWWpMVUnSAf8BQVVfeXFMUGZfSE03ZWFjRUpfMVpPM2t3WEhRcjhZR2lCb0d3VUVWVHNVV1NhQ0dTUEJlTU5ObE52Sk55YmM5NXk3R2ZkdWh4TUluZWRnZC1lWGtBRzc1bUN0MXRUSnRWY1NPTy1sV3pnYmNLaGpPcTctaWtsSXNuV0VYaU0tMDl4Q0lYU2RmZHJWcm9VX3FQRkJReUQ5ZzB6RGJCckxhckcxUkVSbFRwcEVPaGlvUGVjWkVsVFJZSS1IakpSUmNtV3JYUGFlRUdtTHhjczQwVlVBeEdYZXJJbFplQ3JpeTJ1akJmQTJ3TXdtU1JuQkktN3V0LVZvNW5NRllqTFVJ?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-10T13:42:04+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "USA, inflazione novembre -0,1% su mese +3,7% su anno",
+       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLU9GOElRYldrN3o1VDlvaThDLTRVSUlHdkVmSnUzZDI2Y2ZjbXlRdW5OMHI0WF9kVW9vOHpMUkJFdjlYTmJZUEozcEFOTjRFeVZxckx4XzZmTlp0VVZaclJwTUlWeXoxemt2WjVlcnVfaEJxdG1QUFpfRWZISEtnbFB3Nmd5NF9BekNmblNEV2p1NzJ2Um04SU1XSFhzX0dRSVVURUZMS2NkSi1oYUVYYw?oc=5",
+       "source": "Teleborsa",
+       "published": "2026-12-10T13:34:28+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "La BNS rialza le previsioni sull'inflazione 2027-2028",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOck5FUUZ4aDhZNURyNndId0dQaTNyWWpadzdYSGwxT0tYcEozQWdvd2RvaXJaVFo5Sy01T25td0RPbWYzV1ZQbk4xUVVydjFFS0FGeUJEWXhMYTQtbmpRVndaTXF1dVFwZjFXSDFDaGJGaVRnRGdoS2lDMXFHVXVrUHRSWFZyeU5ZUEM4?oc=5",
+       "source": "Corriere del Ticino",
+       "published": "2026-12-10T09:27:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "Growth & Jobs",
+     "tag": "GDP",
+     "articles": [
+      {
+       "title": "Il Pil Gb si ferma a ottobre, crescita zero contro attese di +0,1%",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80cG1UVTBVWG1DbjFDWUxXZHl4cFFLM1l4RkhYTFdzOVY4TDJ5M2Z2VjZXVkpFZVNaY1BvMTlERVhBQl9faUpHTXctLVBkeWwzem05ajk0a2REM0dSNGhabHJmTGFZbVcyQVdCZDllNE9ReU5pek5TOFJZeUw1dw?oc=5",
+       "source": "Quotidiano Nazionale",
+       "published": "2026-12-11T10:20:15+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "UK economy stalled in October as consumers faced higher energy costs",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN292VkpNVXA3LVRJLXpmOElMNXV3QzlBR2Y3T3g1TkZIakt5Q196ZVdhSWpBS3F4ZEgxTFJndDRSVHprWERLemFHbTZiN3djTXFPTEFOOTZndEhHSjJhdzFfSmNuLTkyNkpOSWJQemw0LWxSeGs3TmJSVTNOcTNOS0FsRURQSFlSdkdyMUlKV2hGbUtYX0xNNEhMOA?oc=5",
+       "source": "The Guardian",
+       "published": "2026-12-11T08:12:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Regno Unito: economia in stagnazione a ottobre, dato sul Pil sotto le attese",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUl90R1dFWGp5VlhNVHMxZm9BTGZiR1R6SndlQzJGNERIMXc0WVAtY081V1BlVDR1dFFLSG1FcS1KNUJYRmtLelZCY19MTGJ3QmV5Z0c5S2NCck94NGowNlo2Nm04TTVsNDhNYWpsYW1kUVdWT2NxRlhMeUFkcHJxZWU2NThlWmV1YnUzOEdweGZFU2FqUEhKelFqVnFrRGJNRFk3YXRvckZzYms1?oc=5",
+       "source": "Agenzia Nova",
+       "published": "2026-12-11T07:58:17+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Il PIL del Regno Unito non cresce ad ottobre per la seconda volta negli ultimi tre mesi",
+       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaFp4Z0JXWUhwMm0xc3hMSHlwWjlzVnhHOWFBTEF4aUZQSUhJY1JrUHVzaDlEUU5tWFRxemw5SWxxRG5sV2xKZjFqUFBhQnBQOVFFbzZaWW5td21jM1h6TzVQbVU1ajJsQS1YSnhQZjIxQXU0ZFNoeHRUYU0wbTUxak1MUnJUUTlaVmhjX2RLdlNtN1pQR2ZRTFBLUE1ZYjJyQ1hmeTFEaDNBTDk1SFFadWJFSmo2QVp5YzJWZHBDY1hjZmFUaUlnNtIByAFBVV95cUxPaFp4Z0JXWUhwMm0xc3hMSHlwWjlzVnhHOWFBTEF4aUZQSUhJY1JrUHVzaDlEUU5tWFRxemw5SWxxRG5sV2xKZjFqUFBhQnBQOVFFbzZaWW5td21jM1h6TzVQbVU1ajJsQS1YSnhQZjIxQXU0ZFNoeHRUYU0wbTUxak1MUnJUUTlaVmhjX2RLdlNtN1pQR2ZRTFBLUE1ZYjJyQ1hmeTFEaDNBTDk1SFFadWJFSmo2QVp5YzJWZHBDY1hjZmFUaUlnNg?oc=5",
+       "source": "Demócrata",
+       "published": "2026-12-11T07:42:32+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "UK economy sees no growth in October",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWmpxeW9fR0pBem9SM0dFdndQYlVfZ0hPb1ZXTmdFUGppQVlpMnFydU45NkhGM1UwbF9fM1R3VWhaZ0VjeWRDRGVTYjhMUFNIejRTdDZKVnJFcnM?oc=5",
+       "source": "BBC",
+       "published": "2026-12-11T07:13:48+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "La crescita e la tenuta. Pil in aumento nel 2025 ma disoccupati a +19,4%",
+       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzl5QzJxZ3htRWdPM2MwMzU1RGpSWUZ1b3NvWGt5azVPTjhHNDhCaFBfc1NZOWZTWmR3RXRVbjJPc3hmeEpGYjdJSEp2VWhuUFEtSDBHclNJUFVCajVhc2pERUJqeVp0bTBaLWp0dlVvaDF3ZXVHdG5kM1FmWGJIbmk0eHZfMkhGNmRwMVlLTUs?oc=5",
+       "source": "Il Resto del Carlino",
+       "published": "2026-12-11T06:12:12+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Plan sets 6.5% GDP growth target for belt along southern China’s Pinglu Canal",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeERNVjRqUjBEQVdKQlJoMWdtakRTdVdFemhMcjBVeDF3ZjZyalk3ejhzRXhOeEJoRjFjdmhaNXhIa2N5bGF0NlhNQU42b2JVVDNHLUI4dU8wMXI3VjY2c2VqUFNadS1aMlhxVGZ2ZFNyVFMxdnZ4b3JaSUN6TEZQeGtrSzBhYjdVSTBDdmlGdzZNWGdJWUdZSnRyRDN1VDJWSjlWZ3NfMFhMM3Z1aDJ1UzdxbE9waWUtcWZma25iV0plald4aUE0V2E0SDdJTnAtdXJ1aNIB1AFBVV95cUxNZW9EczZ4RHZtZ1lZdm5KQVFWLVRTSmctZzk1ZGpleUstLXRtREE5VTAwa1lBbnl3M25VSUdTeXdybl9PblNvZEJUWjRaZ0FLQnFmcXo2UDhfLXZZOGRFSi03UW92TnkxT3FhSkY1d1YwV3c2eFExV09PZDBfT2lxNGtLWFI1SHVNLTNtbDBfdTlVeWlOblBUMVBsd1NCOWY5cXg3dWVnNTB3bktDRDdpUEM3TzZ4eTJDODJVb0RQYnYycW1rVzZKR2dpU1lhNkdGaE82dg?oc=5",
+       "source": "South China Morning Post",
+       "published": "2026-12-11T05:56:05+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Chalmers' budget savings swamped by worsening economy",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOazBuaUdMczAzTWFKWWxmdklRZUNyeEtsOFVVUGRFRzhCUmF6Z2EwTjF0Y2IzSHU2Tnp1Zjg2T0phbkF0SnU5N3JQWG03QVdwZVo1RDJiUEhIOEs2bnVzTGluNkhxZlI1dksyeHU4bUhuZWlfX3F1ejNya29ZX2JiMXdGTQ?oc=5",
+       "source": "Yahoo Finance Australia",
+       "published": "2026-12-11T03:17:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "State Unemployment Benefits Systems Are Hit in Cyberattack",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR1NraFhRenA1MXVZdGQwNG9VTHlnVlFlX2tVWHY3VmpzdHYxOFNyT0YxVVc5Z1VEaWo2VjcyMzVZZ1NITVpEUzVoZ0tObk5xUU1OOWYwSEloOUpkZzZPQnhuVy1sUkhPUjJUNXNGRlRETE83RGZ3OHlIeVFwcHBQSjNSRW51SUJwcC10ZTAzSQ?oc=5",
+       "source": "The New York Times",
+       "published": "2026-12-10T19:08:20+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Pressione fiscale, Italia quarta tra i Paesi Ocse: il 43,1% del Pil finisce in tasse contro una media del 34,2%",
+       "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNT1BsSWdvUV9nY3o1NmU1bmxDT2hGVzhsSUZmbmFkcklwT21WUkJHdVo1NFhUaENrVTJ5aFlaMndqbUhlYzlmS2pPTHJ6NktEUzJqUWFKSFZzVEhjZzU2MTBzR3dUTll2Q1g2YXNEZ1prYl9yOURVWGIzbXNhUFRBV216ZFZxN3hzbC16eVVNTV8xa0VjektNalBsdFZFa0JEWE5udFBtWkFtZFdVZFV3NUw4Q0prUUVCY3ZpYS1DZDNWQVZaZXhmZkNWQnFsdTVIQnVGN3QtWHpmV25GMV9BTFpTSkZFWmxNTmRmRjNHd3pZVWt2cGFLaERJYWM0SUpvanJxOFFGbUpBY1U0MXNxdzM5TG0yVWF0ejFKcDYycWEwTUdiQk11bDU5N0HSAbICQVVfeXFMUDlteVVnYlYxckdLNm9FVXVIV2dSX2QtYWhMMTJaZTNYcm1NRjhrdW03QXkwMWtudkltRVQ0YUZLbFduQWNhTHk0dEYzNDBhVFpMaGV4dUlPMDRKMlBqNzZRQUdVY2dDQWtTU0JLLVk3VHhVZDZCdjZodjIyeXljS3dyempDWXV3YTVUZkZEWWRERGdPOFJzR0dPd21jaUZnWEhmV2Znd0dyVzRPa3VSRkhwNVNMMHpnVlZPTFo1a1R4YWJ2b25UX1ZRRGVsRVRQS2x6Y3gwb3hVX1lIY05keEdGNTBpal9NY0lSV0x4RzZGNFZmRGl5bFhyUldpQ095T0pQYnpQWGRDZm8xd3FTTm1VZ1FwenAxTEpPdjBvZ3JFNjBkMlRMXzlCaXVnYXNlc1Rn?oc=5",
+       "source": "Corriere della Sera",
+       "published": "2026-12-10T15:05:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "Bonds & Yields",
+     "tag": "BONDS",
+     "articles": [
+      {
+       "title": "Spread Btp-Bund sotto 102 punti: cosa sta spingendo i rendimenti",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1RoOFZmSHdlNmlCemhQUGJ4dmVtR0wteHRnblFkam1wSFRQVngwWmVNd2JrcE1iWHFGNnpGTGk1cEdiUlZOU1lDY3J6SHJPcTdHTWdGa0ZZTVAxamk0NG9EZlJhaWc0ZGlwM3BYUTJLWVRDTkgwaFc4d1BPbTRSQnVmZUJDQmFXM0tqSTNLcTZkbDhhZEFYVFNPdWgzQTFUWGdOa2QzZmZsQlZmS3JUcUF2U0NlZThXNWc?oc=5",
+       "source": "SoldiOnline.it",
+       "published": "2026-12-11T10:57:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Treasury yields slide as investors seek shelter from stock sell-off",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnhScEY0ZlllbWVBME04OG1wckZYSkNDYkpYdlNjdS0zZ1M0bk9C?oc=5",
+       "source": "CNBC",
+       "published": "2026-12-11T10:40:30+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street",
+       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
+       "source": "Yahoo Finance",
+       "published": "2026-12-11T09:58:53+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Lo spread risale a 104 ma i rendimenti calano ancora | oggi l’ultima asta dell’anno",
+       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGhYdnZDM05ObzZodDNLS3RfbVFUemFhTjNOMGhIc1FLMnktc3YzdG1WSzl3Mm9iemg0OWxJUWplTWhQdEFpaDJWOWNyREI2c21JRE1vWHc4WXRQQ29wQmpEMkw0d25WTURBcExLNTZTLVp1RGtERWxiamh1NFJfWEJ2SVFjTWNhWU9QTGdpMUxkZ3ozTjBkeG51eG9oVHBNY1M1MGUyR25zY1N5NTN1TVdBYW9Hb0U0LWczSkt1OA?oc=5",
+       "source": "Zazoom Social News",
+       "published": "2026-12-11T08:46:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Piazza Affari affonda (-2,09%): perché tech e banche trascinano Milano",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWDVKSUVYQWxHdG5GdmRGMjJkSWc3bnlmNlFObmtoNkVXVUpLUE14UlcyWmVSN1lZYU80MFcwX00yYnM1TXZHMGFPR1pjR3puRzZSUXJzbTZlcmdzMi05Z1h4UWJkZVVPOUNrd21OUVAzVXNyMVFSUEgyR1ZGYnEwWVZ5X3diZ1lDdHFFUm5iaHBwWDdDanpsZFMtTGFzZUIzaDRhTGFXVUt4OXZzRVpUZk93OA?oc=5",
+       "source": "SoldiOnline.it",
+       "published": "2026-12-11T08:37:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "*BOND: spread Btp/Bund in allargamento di 4,86 punti base a 103,598 pb",
+       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQandKY2dfSDVEQ21FNk50YVh1YTVkNnhZckZOektHaFhKX0xhWVM5enJJQ1Y5VXRwTE84RV9zeWdJekpVeEZhV3Q0SDRzbXBRamJ5M3dNQkFzU0U1bnV2YzJrYWtZVm84RXp4bk5ubkV5QU5vRTl1cTVORnFqT3FZQU54Y2VRZmk4SklXX1Y4bm9mWE9qU3lmT3Mwa3pJVnlnQ1h0NU4wTElYU2xUTWplR0dXNm9JdC1PVUJlcEZGSGpyQnVCcnZn?oc=5",
+       "source": "Milano Finanza",
+       "published": "2026-12-11T08:11:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Fed may be losing control of the yield curve: Strategist",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa0lnbTlhTkdNdEpNZWI1eUppd0t6MHFNZGhSWmZZelU4b0hRZ25lUEZ2WVVialQwYnpxRzRIbWpmRWNZT0FOdFBIQ1dIVWxqVDhKSnU5c1Njb3U3U1VHdldyQWZxc0RVTHBUbDVZcUV4eG5kTWUyQ3ZRd0Z3VTRQRTRPNjFTTFZ0c2tMdDBULVhCMk45UmxiMk1RaVBXSnc?oc=5",
+       "source": "CNBC",
+       "published": "2026-12-11T06:44:50+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "The Bond Market Is on the Brink of Sending a Scary Economic Signal",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRzdNWkZ0aW4tRUxHa1drVUpWVi1YNFUtcHhhd1kyWWxHOHExY0NhZjVsT1JhemI0aVVEZE92X0VBOTN5Y2RpOERUYUNFR1lVSDBCUmRQZGg5QmtWVTg0SS05cTZwVEg5ZVlHdjJTbkVzZl9KaDJLYXRzTmd2dXRUQlN0TzFNaUNjZFNhOTlyWDEyYTJ3ekliVkNjWW9kM3JLVGluMUMtUk10ZmZj?oc=5",
+       "source": "Barron's",
+       "published": "2026-12-10T21:47:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "3 Financial Stocks Tied To Rising Treasury Yields Investors May Want To Watch",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDREXzhQMjJrajBOV3g1U1hhdXJZc0hlVHBKRHpSX19mV3JMamZ2aWkweXhiM3ktdTRBWS1taHNVTkhwemI5VDJDYlJIRjZ3TFA0VEhHeWJSLXhRa2ZiNTNSWTVQZFpqS3pWUW5rajVTODlVUGxsTmdoelltOHRzWm13Y3c4bTR3RVF4Ul80ZXdhQVQ0b0FlR0pKWQ?oc=5",
+       "source": "Yahoo Finance",
+       "published": "2026-12-10T21:12:17+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Titoli di Stato europei, rendimenti in calo: spread Btp-Bund a 100 punti base, Oat-Bund a 130",
+       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRnU5aExzQ1FRN1FwUjJpaW1yRUJpa3plb2VQNEgxcl9XMmlJYi1GbmtmanI3YWw2OWcwOHhBdVd4c3lUeklYbmd4cGFVdXF1ZkZNemNvVF9BMVlaWFhmclRQZEtfYU0wUmw0TnJmR1FVbkY1R0xYLTQxWGtWWk5xX0k2YTdJUEdzYU1TODZQY3NORG5yNnNRRnpVTHIyQm9IeGluMk9sR2dMVjV4blRYZndCLUdwd0ZuWFJYdWFFTFZwcTRfSjN2WVZUNVdiV2V2Mnc?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-10T11:01:49+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geopolitics",
+   "title": "Geopolitics & Policy",
+   "description": "Trade, governments, regulation and conflicts with market impact.",
+   "topics": [
+    {
+     "name": "Trade & Tariffs",
+     "tag": "TRADE",
+     "articles": [
+      {
+       "title": "Xi Jinping al G20 di Miami con Trump: dazi, chip e l’Europa a guardare",
+       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tcXpJWkR1SnFIeUszb3JQMDViQUpISmM0NVd3Z2RjaG5yUUNiRWVjWGRHb0ZZZkY0MkZzSDg5Unp1S0ZKV0NuYTcybVZWUjg5WnpLRG9rY0lrMHlhYmNnYmRURWFmdXc?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-11T10:31:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
+       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbEJoS0hrODZ3WVg2YW15bVBJZmpCTmEyeUdLMFJFdDBXQTc3RUtqcExHQTRSb2lyNkZJajZwdmROdnUxYVNwSmpOazE0QU8zenVXMDV1dGJjNmo0X0lrOU1MX3lpWFU3TXlsaDNXR193RHNuTGVCZEFJZS1PdVE0OF9WRHNYOFJJYkVTOFRUazVsNloxdk1pTGJnNVc4LVFIMGVocnB1RmZDUF9lQzlzUWxtM1hudXdYM2F2QUJOTG41WWp2ZklTTWh0VmJnRUdQcDFIRFo0dERuU3R1Q21uXzNyVU8ycU5qbVE4?oc=5",
+       "source": "Yahoo Finance",
+       "published": "2026-12-11T09:50:21+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Olio extravergine italiano sotto costo, l’allarme di Cia: \"Stop fino a giugno all’import extra-Ue senza dazi, prezzi scesi a 4 euro al chilo\"",
+       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOczVZelJ1cEtiNXFjV1hiUThYUUtIdlBHSnNoNk0tZ05yQVk0Y05wZXkxZ3l1Vkt6dGFHUFd3Q2hNMUhubWlxbVp0cDRNczdoeTJXS1diaVJGUmRyc0dJeDZTdVlBUGs2ZnduVkxEUEx2Wlc4SkdRMzNRcnlZMHZFZEFkMlJPdW1WaDYxa2twdXNBdWFkby1ncXpWamhEODlWOEJ3Qy1CN2dScXFLS25XbWlIVDFVS3BFVFdZeTBDTGMxY0gxSXFXSndnZGZETUh0MWZsQjFlUUpnUC1Zd2gxbjNJSWVtNm82YmpUeHJhZ1FUUHFwYlhBRkxxd3RYTlFPTFFVRQ?oc=5",
+       "source": "Cronache di Gusto",
+       "published": "2026-12-11T09:25:56+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "India and Britain Are in a Standoff Over Scotch. Here’s a Taste.",
+       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX3Q0SXJ4NEJDRUVyX3lBNS0zSUQ5MDhjOW53REhxajFoZXhQVjAySEpYMkRMTndQVUVxT29GTnI1TXV1ekpaTV90N01mamNGdnZxcG5Kb0ZBUU1UaG9uQ1M0QXFyeV9CVGZCWmpyZ1dfUXJScUpPV2xPQTBKM1dlMXhsUkdPWDNHMi1JWUdWWQ?oc=5",
+       "source": "The New York Times",
+       "published": "2026-12-11T08:17:35+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlY0MGNVeW0xQXF4UTBWc0Y2X2ZuODFub3NEbFlJRXpmbVdyT0RzQWczVEJ5RDNUNF9ucXpScFhwSU9YcVF5UHlCaU1HcmhnV3ZpWVlEY2lOVDFtUUdZTm51VFExY3d3Z3h1dFZsWG9mVWdvRlIzSDJPcHFhUnBXRl80U190R2pRdG5wV1A1UXMzZFBUdEJvZEc3MmZFQktUVU1ONXpaS2pBd1J0VHFPZm4wZw?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-11T07:51:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Trump: US, China to extend truce",
+       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwSmtyT0M2STlDMno1QUtoMF9WbXRvRjh6czRRYjlmUGhkUjFWeGxBZlVXNE5RbVU5MG1YaDZKenZUcmRjMlY3NVY4RkQ3Smo1RW1HeGRReklfR19jSlZUb0gxTGhKWEV2Zkc5ZzdOUDRaRndUY3lTVmN0MWF6TFE?oc=5",
+       "source": "Northwest Arkansas Democrat-Gazette",
+       "published": "2026-12-11T07:45:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Nio, Xpeng and Li Auto move to calm fears over access to advanced driving chips",
+       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUDVsWm13cnVjT2dtMTlxRWd5QkJ1YzFfbzJMRTBnNzZHazQyYTlST3paQ0lrT1c2MWlzTUJRNDZSMTFHcGpPRTA0Y1otWlpSVDRpWXBMUWhVTkpJcUV2UmdWNmVoVXhqbXhFTi00VE4tWFN3a2tUZFRQc2FqLThpYlVBN0k3anVJYUNoUW1NREJ5MWFrS2pWSTBjdkpJZW55WnN6WmlFa2dBcm5WQXpVV1pWWnIxbU8zZVl6WHR3cU0tdWpxSlNKN0F5bmlEY21MVFRUbmJhNHk5UdIB2gFBVV95cUxPTmxRc21EQzgwZHYzcnMwM3VYd1VMdzVrV285ZGdvM01aaWIwamhVWEN6MXRuTUt4cmp3aVRwTV9YdVpyWUFtTF9BUDUtX29yN056WHh0d2lYYUxzcXBQQi1LbEVKX3M2Sl9Gb2E4aXV3NV9QazhvdjFjV0Rfa0JmLXdVZGQ1Ni1zbnJHQXZMc2JHUE02UDRZMFpPZUE4MGpCc2MtLXRKSUt0MEV5UUQyRWJ0YnBISWlnR3ZuZzN2blp3RW5UYXcyWFpkd2FTTFFYdGNYUlNOUDRmQQ?oc=5",
+       "source": "South China Morning Post",
+       "published": "2026-12-11T06:00:12+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Cia, stop a import olio extra Ue senza dazi fino a giugno",
+       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQdGdod01Vbnc0ai1KQ3BwbzFEZzFBRV9QckhGejlVMFFmRDI3Q2xGUm51bHNrZFZFTHZSc3NmazFpX0hJeVdpMjZNYVlOWXdUTFBzQzhxU1FXSTVPdTJOSEppZGc4enoxcXMxNXZUd09zN2hxNXZhZEZPMlpXMHR1Qk9TSU1TTkNROGNjTS1LNUVjRWYxcE9JMTRwM1AxQThPRWg0aTdxMlQzZU14R19qNXB5NEVVbkdaVExreDNnMXM1OTlJN2NEN1Fvd1VwblNDdUZYTE54dVBucjJwRzYzMkpxUVlsemllTlFYTGlXMWl5MHhnc0FTU0dGTURUX3NO0gGGAkFVX3lxTFBTdnRGNGdScW12RE5sejhmUGxkMnViLWpRdmJvR0xMY3pSNUhGVVNOZnlGdDViVUlTOE4wWWVQN2dqbmRGc0JGbXQ2QkpQQ3Y5c05jZVFEaHhYS2FKbDlEQmotU0VzWC1OdDJzZW1OSEhiWlJ0aXdENnR6VklINzhrNU5EWXNNR3NmekpFT3hFSlFIalMtbWxBOUlsZnFZd1NtYmRGb3d3VFJOcS1pTUI0bnRsR3lGYW14N1ZiN1E2cWgwRXRrRFVFQ2cxOF8tUlljOU0taVgySzR2a3JFQmV0dkhtcUxZWU52NU9FVlRJOWw4SXdnZlgzNE1icG5kdy15V3pNOUE?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-10T14:31:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Šefčovič al vertice Mercosur, 'massimo impegno su attuazione accordo commerciale'",
+       "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc21BcDhsWHlhR01YMU5CZHZLQUthTF9pc21DQ2l5UG1WeGMxa0tiZm1yQWt2aFh5eV84NkFuSlBvOW11LXNtc1o4ZVlTNFBFVjF6R05vRVQ1V2F3LWdEUUpEM3FyRGhtY21ITFkzem9kaGY0V2lWR0NPTWZtcmZkU2VwV0FVclB6c0RNWGk1TjdNUlhJOXprSW5LU3ZYQURXME1JMGw5Snc3Mkd4alQtTFVvczdnQkU3UGRWTGVwUXhuenMtcWRTQjJsWG5NRWV3UUQxVHlwMWtPT1BUMnF4YklmQ2RpMS1UU1NDYnp3VUlpVTJwUHh4WVpWT0JNREhVN2pXcHlSWFhoUQ?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-10T10:22:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "\"Diversify EU\", nuove misure Ue in caso di guerra commerciale con Cina",
+       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnd3pxeUNqeTVYaFdzcUdIZXd5dEFJQi1WQVY4UVNHTTNnbTltSzhoX25lQjExeThYY24zZEMwWERUWE5LV05GUjJxcEpaS1N4a0lFcEZUOXBfZ1k?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-10T04:44:28+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "US Fiscal Policy & Politics",
+     "tag": "US",
+     "articles": [
+      {
+       "title": "Il futuro, made in China",
+       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMHBwa1cyMVNWX1pQYUl1cnVOYnlUNjVjOXR3WHZwdkkzNG1RUl9pcUpvUU8ycXYyY1ZaWkR1eVJrYXlGcS1jb2psNU12bzI2VFJoRGljOFFfSjB3RzF5VHkyVW5aS3YyNnpjb0t4N2lhVE1sZlpKVVFJLUZJaDd5c1BwQlNUUVRJdXdKVA?oc=5",
+       "source": "Internazionale",
+       "published": "2026-12-11T10:47:57+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "La Camera dei Rappresentanti degli Stati Uniti torna a mettere in discussione la guerra di Trump in Iran",
+       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWJvdlJlaHNibl8xTzBoUnlfZjVFVjBlbWpQeEdnRzEzNnpfelhWX2h2Njk5dVMzdmR6X18tNjVCMnVpalBkemZyQWNPOUNZMW1BRW5Ub3BqaUoyZFRPTnVraVI5U045bWNWR1QxdDY4bmkxNUlzMmFSLXlRU0d3NmVJZXEtWEpYZ1JPaFpCX3BwUWZUQWJfZ21nQjNRa0tpT1FqQWVNQUFCT1BYcmRHd3B3TFRMNWVvRGozLWlqc0ZWMlVXTi1FN0xOOG55cFVyRXpGOFctaDYzRExFV2xFX2xn0gHnAUFVX3lxTE1yREt4UFVyM0NLTW1mU3V4RUJkWHJzZHpqZ25PXzJkZDNRZjNwMEZEVk5BRlVfOUZsa3pWYUtxOFZJMGtzdXNHcUx1QkZHUjBwek43dWMtTWQ4MFN0S0U2Y2x0UHM1RTZ4dmlFaUt6OFdnZ1l0Y1hTQnJkMjNJVWZGTXRES055S1pTVEZRUGx1NlFhUkRRYTE1bE1HdEVnV3BBZ2RtdWRfZWpQa2RMeFM4eERqNGNLamloZWY5ejBteG5EWEVaUVhuWG5keHVPMDY5NzNnbkY3WmF6ZWZFYjA2NjBRQ2JVSQ?oc=5",
+       "source": "Demócrata",
+       "published": "2026-12-11T10:18:28+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Trump riceve la nomina di agente speciale onorario dell'FBI a Quantico",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkRLRXhoMVFUak55THQxYnAweDZqLUxsbWs2WTdEYV9zR1p6ei1PS1oyekdvZzhCbzZqajNxMnNob21Cb1hJbTdyS1lwTV9aZFcyQjNEYlV5c185UEdUdXZLSTBpX1ViQzJJZ2FmTU9mUmFRLWs3ZUduM3ZSM1pBU2tmS0xPQ2dXQVJkZmdRN044akFXMnhNRXJMZ3k5QmhwZG1ONUstM0tocXlQLWtSVU44RE_SAboBQVVfeXFMTks0MmFGdjRkMnZGTFBfVVIzRTFZejR0S1Y5anJVNE5wTGR5RUZiaVJaUUhXcklsdHNTUWt3TW5qaDVNTTBLelpXYzVUNzRaYlpndXUzQlYyTmlaTFNoMHFEbEN2YUJKbzVUcTBiYm5vZDBSRUM0ZGx4RnBFUVY2UmFpbjNDMi1IdWYtbXAxRmszS3VtTU9nUXE4bng1aGpWcEhBaFJuT0dheTZVTlB1WHp2c1A3TXdDc1B3?oc=5",
+       "source": "Demócrata",
+       "published": "2026-12-11T08:18:34+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-11T06:38:58+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81b2VlTHRlZjdCcVB1U2pEcW41OXRzRkN3NzJ6SVpKZXppMGtTTENleFZiVVJMWkllWWV4VEozSXRhSDdzaktfOFR5R0NZMW9ESk1ZdHRjTDM0NXcyMlU2MGs4M1IwZXd6QmM1dVdVSdIBdEFVX3lxTFBubUIzRWFZWFRyNWFjVnA0QnFrYThsNk9yeDVtV0ItTldqX3czaHZ4M2RFc3NpZmlOdjBiRUc0YmxFVEpRTEF3QlNjalRSRFVKQ2x0QlRZWlFFMnQ3WUdNNUhpTWZFT0RSRTlMYk1XX3BJRUVf?oc=5",
+       "source": "CNBC",
+       "published": "2026-12-11T04:27:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
+       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBOX3B6cnlQX0gtU2JDX0pkS0diWFZURmR1V0t2QmMxYXJhV09Sc3FHVXBqSnZtR0QwdVRCQ1hBeU8yeHlOVkdwM0lfNS01Ny1MTWNheHQwbF8yZXg3al8zUW1lc1puclhMdzNoYk5wSU1feGV4NDdrV2JlamZFdGxPQW5WdDhDcFhwYW5CX210VjNwYWlJ?oc=5",
+       "source": "The New York Times",
+       "published": "2026-12-10T23:14:58+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Trump: «Senza di noi la Svizzera non esisterebbe»",
+       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0ZlU1d0bERwcFZJMThJOU5jUmppTkhRQzFldjJSdzhCVl9NNmFueUFsWGdlVEJMTVdUNHNnaTdLSVRsSTc4RGUzS2gzcEZfdGpqR3dvWFkxVm5KODBQdTlqTUJ3VHpkQU9heE5BZ0dqMWx2bmdGMG5LMFJuNjF2MjB1bGNuVlUtakl3?oc=5",
+       "source": "Corriere del Ticino",
+       "published": "2026-12-10T19:48:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Senate will take up House bill to fund government before shutdown deadline",
+       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3Rrb2xJYmo1VFBOMkJoZ0VaVG1KRXZZZ0RaS3hTV1dScGNNN0VVakdSUWEwdGgwZHdJVWR0MVBFZktiUmV2MkJNX0RWZTRsWVVWVnBXei11SDlFWjBrRHhLRUtfb0ZYTDE0RXZ2cTQ0UVhmd2RjUzgyZ3lpOTFKSTVQc1pnWFpaaXdlc3BVLUQzN2hC?oc=5",
+       "source": "The Washington Post",
+       "published": "2026-12-10T09:26:43+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Usa, 190.000 bambini rimasti senza genitori per le deportazioni dei migranti volute da Trump",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTmE2T0ZoQzRLdmVPUk5oNWd3RWc4U1JaSVB6bXptUU9pWk8waGhTYlRleU5oWHdVcTlabEhBMUZnR2FaLThEZXAyUzFncThiX1VJcFNtSW9HV0FHb2ZNcnEyc0RURGxiem5DM0FNZ3ZzMGFfNy1SeDlraldMU0Ixa3pGMHI5dkpwdkN1N0pZcW1ma2xON25TLVVYbDFQNXF4elVMczZsN3psWllQbmNJUlJWbjZyR1kxVkE?oc=5",
+       "source": "la Repubblica",
+       "published": "2026-12-10T08:03:34+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Thune readies vote on House funding patch amid Iran stalemate",
+       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS1hIM0x6VGlDXzBZNkRlOVg4WHZzQ0V0ZjRlczVOcEpPajF5VEt6c0loYzd4bU1ybVBBNFRsMW0ySWZzam1NUnJZWmVuUkJLc1BVcElWVklZdVE0TnN1azBCTlBUM0p0NXU5bDc0eXZac3dNa281MFRfd1lTNnNqcUYyd0ZBNUU?oc=5",
+       "source": "Politico",
+       "published": "2026-12-10T00:48:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "EU Policy & Regulation",
+     "tag": "EU",
+     "articles": [
+      {
+       "title": "5 takeaways from von der Leyen’s POLITICO 28 interview",
+       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTmo4dlByelFfQ0RFYlRpdjBxUU9MUmh3alpjRzhvT3MwTTJfY2JrdHNRazA0blNLMkxTNk9DWmE5OTB6N1R2cm9MUmttQ3J3UVZDZDI5bERRNkZsOXdJUmppVzZaT0ROMHBFZk1yQ1RjOVRKTXVGQWluSnNSZVI5U3VsSmIxYWxQYWdrNXRXeTh2YTZXSXl2eEYyWQ?oc=5",
+       "source": "POLITICO.eu",
+       "published": "2026-12-10T20:26:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Macron will do ‘everything possible’ to secure EU budget deal, von der Leyen says",
+       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52WFFxbE5kbFVxcXBYcXAzcjFUUzVHUWI1MnJjcjI0d2d0QWx4RW10dkxzMm5xa2o0NlVTRURVRFlOOWRVc0tSMXViUnZzQkdGUnQ0MlUxc1l0ZUIwUHBCNXZ1T2xxOWVuTzF0ZlgwMTFOeFp3OXhR?oc=5",
+       "source": "POLITICO.eu",
+       "published": "2026-12-10T19:15:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Fitto \"Auspico che bilancio Ue resti ambizioso per giusti equilibri\"",
+       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM08yR0ozLWxRTTZvUjBpallGNzNsNHc2X01CSzJBNjZVVW5wSGtkOEVGWmV2SVZpbWM4OGtUa0phWmhIdjBXTzBWMWhYcWMyWXFxazRBQWRURjE1LXNESW9ZN3MxZzB2RzJPOVJuM1E1QW5EWUR2R25yRWxWOS1FR29NTU9nLVB1LXlFdnNiVk5QMlZOMDJvZ3VOeVVMOWowbW1jOUtjcFRYbWVOUW55RXdNOWhJQncx?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-10T18:04:56+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Fitto ad Atreju sul bilancio UE: rinvio «giusto». Su Le Pen: decide il voto",
+       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2JDWUJoUEF3VVJLSjhISTZRcU8wZUo3R1duLUh4WEhBRUhYaG95Umt4RmtMQ2hIRzloLTFrMmhFcUYyemlOUGxBTlFOYk5mTEIwdkhQSDV2OEFNMXlpd29OQlA0aWg2T2x1MDVDVkozcTZmclV1eU1vTTF6RXlmSQ?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-10T17:47:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Ue: Fitto, giusto rinvio su bilancio 2028-34, intesa non facile",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjZjYyNl84SG9aemN1NGpVcGNnNzFXbkoxVjB1SGtkQ0FPLThCOEF6Z0x1RzlGUXVCZHh6VVdkUzhQSU91TGpmT2JocVEwWnNISmR1bWdrcXNoSGRGZzJzdEIyc1g4T252dHdQV1NtZXM0OXM?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-10T16:34:30+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "EU delays budget showdown to January after Spain says it cannot agree deal this month",
+       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-10T15:32:11+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Eurogruppo: oggi in discussione dai bilanci 2027 all’intelligenza artificiale",
+       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTG9mT3VmVlZhUkpEVENhUjgtMFNqQ3lzckk2cVNhTm9CcWJPYlNBUlpvYWFlbmZodEYxT1U0bml0ZEZudWpsUkRSUmFFdXEzeGFjTE5BMERhcEVqT3NZZ19YV1F3MU1sTEx2Y2pTTVBiNjRrWHdjXzZUUVRXUUdIdHZndGVrazQ4NU85dHo1RTAzb2NTVWl2dFF1dDRsamphVUltZm5jSU1sMEVvMEoyVW14NWgycWY2OFFwVUVsZEY?oc=5",
+       "source": "Corriere dell'Economia",
+       "published": "2026-12-10T15:03:53+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "EU budget: Meloni says no cohesion cash, no Italian signature",
+       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5eVVuVmZSQWVnU3dQc3p2Z0Jac0l2dktGT0pfSWV0ejJzR1ZoLTh2dGJFYjZCbXVfbmpzemkwX0ZpNEt0czZxQ3M1bnZLalZPOWxUN3UyaGRuVGIyOTV0WTlvN0xvZ0xUc0ljWjZ4NTJFU21BbjJVYQ?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-10T10:25:04+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Bilancio UE, Meloni: «Irricevibile». A gennaio anche i soldi per Kiev",
+       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OM2pPaEd4VTVZV3JycWtXUFkwNzRPNHBXdTYtR3ZZME4xZDlYZ1dsU1d0QlRkMTB5d3BWNlBlOG5ibVVmc2swS2hDbVh2RkFJZ29zdi1HWWg3VFc5NUozaG5zNWgwWE04WVk3UEE1UQ?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-10T10:23:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Italy's Meloni pours cold water on chances of December deal on EU budget",
+       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUWRGTEFqLWpybEQtMjRMa3B5Y0k2Y0stemVmVllGd0NvaWdQaFBMN25OQWRkaTZ5Wk5FYU5sV01SMEdCM1BJSmN3TWFJaHZ5bGQ0SGxxMmR0cFpqSllORTdnVnI1aEhxUkJQX0M5ODFBb1F5WlpCeDlHcnJfM2JNcWxnY29XQXZucHFpb3JuN3VkbFUxSloyZ3NyQWVaOUY1cHhaVHMyTQ?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-10T09:14:03+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "Italy Economy & Policy",
+     "tag": "IT",
+     "articles": [
+      {
+       "title": "Industria: Istat, produzione +0,2% a ottobre, -1,9% su anno -2-",
+       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LN2hWdmRhSVJXOVYySEFSeUlFTXZjdlJqbHk2bEVDODRlZlV6a3VrX1hpQks5U3JLNnZ5MFdvd09iVm5HN0pSVm94VlBEYm1jazhsTm9IRlBQRDZlTE5DdTVMYk1lTVVabFpMVEZR?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-11T10:03:39+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Industria: Istat, produzione +0,2% a ottobre, -1,9% su anno (RCO)",
+       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nM3c2MDdFSkFDWGFaY05KSHlsNmNXR3hvWGlwLWFtWGdlUTVQZWY0NnQ3enVzNGlfbzFIc0JDZ0ZLaGtweFpUY2ZFZHhEbUJqamY4NFhhSlFwZWRDZHdELTRQTTBicUlHQmZLN0hKaVQ2S00?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-11T09:36:44+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Istat, produzione industriale: +0,2% a ottobre, -1,9% su anno",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXBUWElFV0gxVXQ2Y3E5bkdiRXJJWk1jN0VqeU9QdlBnbXYwYjJuWGhoTTJCYWttSGJfd3N1MUN4QUJnX3hMN0pZUm9VUHJORHRKT3Rhb3dWMjlVUnNNN01aeV9GSEpLRmNBMzIzR0NrcFktNzVlX0dEWmgxODNPSXhRSDVzRTh1TUdkYWQ5M0hyUXRPcUtQb0lPeHN4VFk?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-11T09:21:10+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Istat, produzione industriale ottobre +0,2% su mese, +1,2% su anno",
+       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMExqWlo4V0VEdHF4VTJ0Vm1ZV2hTQlBxUVNzV2lIZjVUVXBhclJsUzVRdkxCMEdjV0xad0NOajdMcEMxNWtYZl90M0J0RVNDYlhRSFkyN2FlOXFyRUljaXZxcEgtMU1DX0FFWldPd2toR2JkZ3lCMkpRTTVrbkxuWHZqclhlZ0FCSnNyQWViX2lta0ZOWDNsMVF1U2JJd0JVcFVWRzBwSHdkVVAzcmFzTFBzMFlTTWstTktpRFNkSkVOeW5wNlphMURKRjM4bFBNMWZVT1FjcVdLbERVVG5NMHVZVWxtYms?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-11T09:17:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Istat, industrial production: up 0.2 per cent in October, down 1.9 per cent year-on-year",
+       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2pidy1uWDFJUFZySFdJTkVhdDVvUWF4N3pVTVZ6cXdTZ09hQUh6U0xOQldFdDV3NnFRa0I2dlZpUnBwRTZCVFZONENUM2VSaklKanBsTXJkSlZXaHprclNhUDdNOUZWOEFHblZUMV9Pd1dXMkl1M1BPc24xcjAtT0J2RU45SktRd3BVem00eUN1X1VBcHNUYWVfWWFqQQ?oc=5",
+       "source": "Il Sole 24 ORE",
+       "published": "2026-12-11T09:09:32+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "ISTAT, produzione industriale di ottobre +0,2% su mese e +1,2% annuo",
+       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZHdTSmFPVW4yVGx4c0QzUWhIWnJDNmRuOUpndGE2elozTHZ4bVQxamx6Qm1RTk43OEFyeFNiMEJ2aUhraXg3ZGRMR2phQkxQUWxFb1hJSnhVaFhRSGVoWG02Z2F3ZGYtOFBFQmxJZFgtc1J3U1N1M293ckZaLVZwT1RUMDAtWVNvbzVJQndpTW5rUm5SU1dSRTVsbmw5ZDdoRDNKTFF5b2pOMWVh?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-11T08:16:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Le Pen dismisses Meloni’s fiscal prudence. But the French deficit is a problem for Italy",
+       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR19zeV9NdDVDMEo2T3FtNldOQ1ZCOExrWnU3ZlRzX2ZwXy0yQUdPSlBMaUVMVDVpTDNHWHZ0MmVmUWhodEQ5OWlOMi0zckVacW5EMmVFWXl0dXlmZWZpd1F1aWNGN2g4R1cyaWcwX1hyNkFlZmJkeVg2bzB4Yl9OQ3NkNE1peWJ6VUxRWW1kY3A5YXRZMldYdlRMRkl2dmt6NHpHZS1PeXhzLWh3RktYbWN0clk4cnROWklWZDVHV2RORzA5MVBUZDBmY1dNOEZHd3NWUEEwencydDVIQjJ4UHJYcDFWUjZIMjhUbWtR?oc=5",
+       "source": "Il Foglio",
+       "published": "2026-12-11T04:44:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Italy backtracks on curbs to bank-held home renovation tax credits",
+       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWk9kMmJic3Z6a3lROC1oUjB0T0NDYXV5WEVuWmZUTzhWRG1hMXV2dFhLOC1zd0gyWF9WeGxMaTE4bVFpTmtsWUpianFlWDhFRGZxNTZYUExKel9SRndSaWZZcmEzaUdLWFJyUHFLcUdETG1XbGhNTGV0MGtGRENTQkNwWUY0VkxUcEdBUXRwX05DXzY4ZVFMWGRPVEM0ekNUU2lKZC00ZlBaS2I2R2d0Vi1SNA?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-10T16:07:45+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Meloni on Ukraine: Italy stands by Kiev, but no blank check on EU loans",
+       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSlMxT1FNR1NiNnZzUTVKM0FhV3E1OWR0OVR5c2JDQmJrM2JKNTFUZFdzVElTLW51R1k0a0hPcDYxaDBDWGRaeXJRekNuc0pPaHBPQ0IzZml2cXcxM0tlMUtwdnhDUVJ4T0xkbnJ0YmI4QWg4Q25JTXRjaUg4RTNhRldpWDByc2RjM2ZMc0Jn?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-10T09:55:04+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Italy’s Meloni Resists EU Funding Cuts, Won’t Rush Budget Deal",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVWZXYVFWUXhEdWtzZ1pLWkFPZGQ5VTE5UWVRM0RPZldic29YRUNrTFY5YmF5T2VsSFhHY011TmdzMVg0c25icGxiUmp0cnZQR3VydXE1V2dXaUhud0w3NExtRFIwcXFiRVd0bDNfOTNRTDNFQmFJYXJvN1MyMFFSaXRZWDYxVmJqS1FNQXRrZHlBMDh4LUw2R0l0ZUR0ajV3VTB2eG5UaUo2MkFMbzdzaERn?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-10T09:11:02+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "China",
+     "tag": "CN",
+     "articles": [
+      {
+       "title": "China Vanke seeks second extension on yuan note due December 28, sources say",
+       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS0o5X3NCREVGUDYzZzJ2SHZWUTZRd095QVh4MjF0anNsUlVuVWVwNzVfU1lnUEdDdVlZa1NxTXZkYnB1WGdPUDFHSUNHcDg3LVBQQ1drN3BqSEQzbVFJWWU1aC1OSWVwOUNjQ0d0YmMxTmw2RUF1c2R3V0oyeDM2ODNmZXVGYnRyelVHaE5ucmJRajc0aGt0VUFORjhxd3dFeFh3a1JjREJYN1hZNHl2N1I5NE83TUpkNFhwZDZ3?oc=5",
+       "source": "Reuters",
+       "published": "2026-12-11T08:04:40+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Sub-3% Debt Costs for Brazil, Fortescue Show Panda Bonds’ Appeal",
+       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFNPdWQ0WDNyVzFkN3ROX0taSmJmclRYWE84WjN0eFV4ZlNlRk9iUzJYR194Zkt5WWd0dzZRZmV1SlpwX25GazczcjMxWmJLZTNZV19UN2pjQTJnd3lfZ2NWejdiR0wwNXpWaElRS3FfSXZzZ2RlLXEyUWFkdUNBYnJXWVdVa2J2RnQzWnVfdmVBcWJEYmNlcDBxb2J4UHhrY0NXTFJTU0VTcVlKVEFoTU9B?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-11T03:20:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Chinese man offers US$1,500 ring reward, then doubts finder’s motives",
+       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOU01YcU9KWlhpNmliN3BVbWpOeW95OEI3NHRlcE1HQjhVWjFtbjVBMkVuZ0c4NFcydDV5MWRLNEVqMjRwaEx3Mi14OG16RWhKdGxYclFEVHgxYWY2TkxGTGtpVUtRSEd2ck5DTTJMd014Ulk3THdJakdRUTROeEVCX0MyWGE4aHkydjVvVWs4YVZLQVA1WUF6UGIyMkRzOW5KMENVaEdNbDdNTmJwZEFseTBMb3NCdzJWbDdOalNQS3UwaTBoLTdmbUc1THA4SkFRb0pINUx5OTAtTGpBTjA2bG5hVjA5cVZUNkZpSFJhc9IB7wFBVV95cUxNN0RnYnZtb2pTdFkybmxwc08xbFBCREdwbHpqYVpyTUdBM1FaR2wtaHRSY0lxcTZJSXpJVm5ITlhUWEdRVTNCOHN1UjBEYW9LNi1GSm5hSUQ4cy1SYURyMEVsUmxzc3dlT2RGMDZGZWExUjVoZmFhNkZVZm40ekdQYXZWMjhfaWZvWlNKQXUxMnVZSXVsWm9yUE1UTUlLWjNyT3F5Qy1MWWlOTlZqaE5nYVVaeEpWRUI4N2l5NW9qQ1gzQ2lCSTJ4eHZLTkkyNEJKSDA1UFZvVC1pdHlxMm9iTFY0OVVYYTY2NFgzeGJaWQ?oc=5",
+       "source": "South China Morning Post",
+       "published": "2026-12-11T02:45:37+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Abu Dhabi Fund Set for Windfall From IPO of Huawei’s $12 Billion AI Server Spinoff",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZTNkWnhWeGUwcXY3a20xRHJqUkh6UnJnSmlxRi1Hem5MUENQOGQtNkFFSzU0QUZxXzFxb0pObmlORkYxVklVTUNNY2k1XzAyTGdoeDYwY1FINmZ4djRlZThlTEstWncyRVNMbDR5S2ROV21pUXJ1ZjlqdGp6ZGVqWDdDWXNqNjU3amYwMUNScW03LVQ4YVVod3M0QXIwVmlOZVdkcEFhVC0taG0wWndGY3dMaEFNcHZfTVZpMHhFcmF6cGhnU1Rnc2Zn?oc=5",
+       "source": "Bloomberg.com",
+       "published": "2026-12-11T01:54:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Trump deciso a estendere la tregua commerciale con la Cina",
+       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQm4xUkgtb0l0V3dSdENSeng5WjNuTlRHSktzaEpUV2lMTTdMSkVQb2RGWnZGT3g5dXNwVGZFcUlLRFU1cFgtZENiV29VSkFnMVpjV0lSeU1BdlQ1d2VYLVhJSnlRTHlyOUx1QmdzX0VlRzA0X2VrYUFrZXRwcTVNWnItMXFoVzloS3ZWRkc3QmxpVy1rUnJ0U19VTlJPMG5HN3lNc3BrZmFER3VSWWc?oc=5",
+       "source": "la Repubblica",
+       "published": "2026-12-10T19:47:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Cina: economia cresciuta di oltre 11 volte da adesione a Wto",
+       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbURPNUF4T2luanBwUzBLSDAyYU1oZkxxZ0prUkkxLWU1WGk0eGNlYzlxNlZneG1lNS1sSU9QMGlGY25vbjNsbDF5aG1xMlc3enZSYnBIcm1oRXdRdS1UcEwwaWN3a0lGd1lqQ3ZBVmtjWU1EaEV6SzYtTmFVR2dTTjlIWkJTSzJVdTdnR0g5WU9pdUhkREJ5NF9TZU1aV3UzUUc5M3F0cG9oaGNXSnVlckxuSFZFS3FsNzg4?oc=5",
+       "source": "Milano Finanza",
+       "published": "2026-12-10T13:20:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Trade surplus momentum: why China’s yuan has further to run in 2027",
+       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONU53ZnQ3Q3kxeFdYS0Y3ZHpCYmotVW8xZllJS09MTF9tWURoeTRrRklRSXpLNHpRS3NoOHVxdUtvWk9MbHF3TVhoYlZQZkY1b1dJV0hnS2RfM2R5aDVyclhEQTRZelhjUFplWTJlbzhxZUMxd0U0MDN3Vkt4VW45anM1NTdMUlVzTDZFZkhmYUdraEdxSmdERXg4dXVnS2tGd09rWkpDTDU2MjQzMmZxZ09xWG5TcnYzU0tmS3lLVS1UeTlVUDY3aWRTcW1rN0Q5OFU1OVNiMNIB1wFBVV95cUxPQUlOcHJCT2NQTXZndk8zQzhIWksxaGJTZlpKZmVHRExDaTBJTVpqNW9raThyTDhycWJuYVdmYVZ3YmpJOUhzYklGcTY4aGtCdnpXUlVUczg5Vk92RXJ5Y2ZTMDAxQXRfcVEwSmJxaF9BNFFPaFR0LUtfWWJSUnlfcms0SlZaTGFSU3ZhNFBHUzNxUlRJSG1TOVFtTURIOUI3b3R6T08wRGt6WjktNXVBZ3pEWnNzbmU3SVZ3dEtKSnRuZUJvWHIzN0VFOFhLWEZGVVVEa3ptYw?oc=5",
+       "source": "South China Morning Post",
+       "published": "2026-12-10T13:00:07+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Usa, la Camera approva il Connected Vehicle Security Act: stop alle auto legate alla Cina",
+       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUFY0Wlk5ZTZfcG40bHVEajhfZUlEdUhRTEZ4LVpVT3FnZnBBRkhLcWRiWU9XOXNrc0NhNnVIaWRXNXVhVnk2M2lrQnlraFFXN0E4RkZHc1Z1SnNBcWV3LWxtUjRQVlFhY29KSV94WFZVVno0WFVjVnhjYXhkRnljMllMTVJ4MnBUOXlJQzkxbzVoUzh3eXVoVU43N1pHa1JOaTEtNUNvTG5tQXF3R2hVMU43MVhqQWVCUEdMbjJkNndnZ1Jpck5fRDFiNkVsLTZGUVh2VVo5eS02QWdK?oc=5",
+       "source": "la Repubblica",
+       "published": "2026-12-10T11:07:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "L’Euro digitale non è più un sogno. L’ultimo colpo di Lagarde",
+       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50cE1zaUY3Vll1NXRWaTEwLWhnSFBUMnBBRHA5N00yekQ2bU9UblR5eUpURExndDg3S1VjZm1LQmZmekNQbW5aYXBteG9EOW8zcXI1Vm41MmdRczEwV0RLNUYyNUtaemJTWEl5MU5jekE?oc=5",
+       "source": "Formiche.net",
+       "published": "2026-12-10T10:32:17+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "L'export cinese di auto supera 10 milioni di unità per la prima volta",
+       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSVNfVUg1MlpqMG05MXp6Zzd4d1RkNjlxREtwTFJnZ2JvQ2xYcVM3NzhUV1RHR2RDem10ekhWNU0tUVd0UXRYcGpLWUE1Y1RuVWNCUDlzV0p4X2FSNDZ2V20xTGxHd05PeUlmdDdzWldVYlBlSHV2cnNuLWJxaU81RzBjS1lhYWxkUmYtS3hEOVRWa09SWVFvR0VBYjNFQVZ2bk9LVk96QTJoVFF3ZnMyTmlMMmJ3ZzEtWkd6Q1hyTExrYnViWUlVenJuNGk2cmRCeWRLQk1KUzBHRVRaSkxEeUxTaHJuN0NrX0dobF9JaHVTd0VhZEJYQ253YmVyaWlfNnZsNGJqQldRVldCVEHSAZMCQVVfeXFMTzN2NVNjMF9mOGpqV2EtVnk3cjRNZlFoNG5BamZUQlFRYlFaSnM3bzU0NkhWaTNkYUNNWUxUUFlXZ0ZCaWtYQzN3RUhNRXNJWWhualNXbHBUdjQzdG5qOFRjMEdtWU5MOUhIVE5yMWc0R2xoZ1ltbkMxVjZnT0pJYlVuLUdFeHJTOUYxN0VRcXM5YWlycnczN0pqYW51VE5YNk9mVzN4RzhzdTlxa3lVaUpZU0sxZ1Z3bElhRDZFZzZDbEFWbzlTbGloYjdRMXVEQXExSmlma01TT05mY1dYUVI0OXVma3p4Z2h1T0xHd1lkZEZFRFQ3ZzhLdTkxNjYzOGhGemRYN2JUbnJibVlyY2kxX3M?oc=5",
+       "source": "ANSA",
+       "published": "2026-12-10T08:21:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    },
+    {
+     "name": "Conflicts, Sanctions & Energy",
+     "tag": "GEO",
+     "articles": [
+      {
+       "title": "Mare Group - Big Data e Cybersecurity, commessa da 15 milioni di euro",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXZJdVlQXzFkQUU3X09WbG9OVkZnNUpGRFhfMW5mSVNDRnhqZDhza0RhODlDeV9tZDB0NXR4TlFZTmhGTkdpdmhhNnFsRnV3VHVkRkpLMHJPSGxnUml2a3NSMjJIaHIxb0lWRnFNbkl2RHl3Q2R3Q3pOOG5SQXBwTG1jcFZpNm9sMFZESWJNTzc5NUZBamhmc0xGcjBHSEVobjZfWTZMdUQyNkEyWjlXQ2R5WE5ZbVIwclE?oc=5",
+       "source": "Websim",
+       "published": "2026-12-11T09:55:52+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Cardinal Energy sanctions crude oil pipeline",
+       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWV4RTg2ZHJ2NzkxNVZVbFVXRWgxb1JaOEgyMzA5OXJJbkNyZmswVmFycUtvQ3NiZC1PazFBVTU1UUhOYmxBZURDQ09YR1Vqd1cxNm5HdUdaOFBveTRXbFZkeER4NEtZSldvYk5maXhTSVFqck1CcW1OajR2UGlBZHA1VGRJS1ZpdFVLOXBIQjBMaXNUMVlDOE5LUGNyTE0?oc=5",
+       "source": "World Pipelines",
+       "published": "2026-12-11T09:45:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Oil markets are becoming harder to control as supply resilience challenges geopolitical risk",
+       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV1lvSDN5emc1YUNfc2FmMHFUaGxuMVlMUjUwTmFEYjR0elZoeWlBTkZOZTBNOXV4UmdNM0Rsd2RaMjJuVmlvOWQxSzY0aDZ5VGhTLWx0WTJKSkNmbVpKcGNKd01WbUJnTjRUcmlVZXJXVEp1dUdoS1YxbS1YVEJvTk1QeGRpVjFqVC1mS1lHS2cwLWlWQkNIWGw3ZjJsTXBFM00wcWxua1VyaFZJV091RFM0Yk9QRjZfcUxBM18ycjlXcmFNNVJHbUc0aWdZQQ?oc=5",
+       "source": "IOL",
+       "published": "2026-12-11T09:43:53+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Irvan Tengku Harja: Azerbaijan at the crossroads of energy security and the global energy transition – INTERVIEW",
+       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVnRTOEd5ZnRYa1ZJV2RnTFpQVkJpakN2S3RyTnBxX25feGc3Um8xN1p2VEQ5TDRpWEw0MUtVM1ZrZGVuSkRfLWhZZkNNOG4wUUQ4OUJEZ1VvYURBeFQwSTd2NUlIbnQ3R1pUdlN2SHpid0RTOWJtbmlNV3I4TzJ3WWxDeTFYZnVtRm0xSFVaWkF0TDBUM2l4c01vV3gxal9NcjNYT2NSSk1sM0lYUGVGZkF3eVVabFlZMjFSTUg1cXZlZ2Z4cUpJbXdR?oc=5",
+       "source": "Latest news from Azerbaijan",
+       "published": "2026-12-11T07:42:06+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Oil Prices Fall as Geopolitical Risk Premium Eases, Supply Uncertainty Persists",
+       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZVU4TzM5SUtYMFdadUdmT2hGX1NfM1JnTDVRa1RkZV92X3JWWVdaRkVzR0R6MVowdzJIQ2ZFa0hpdXN0c3NpX2o2S0ZTdnY1LThCYXd0UnFDQUcwYVRYR0tLZ1FXX0t5X0llRm5tTEJkamdrWFptUEY0Ml8zRjBLdTNrZnRManplVEVReTNYUmdmOWVqQXdXYnVaU2J5aFJjNGV6RHNueDVWeFZxcHo4TVZyVUZ6djByM2c?oc=5",
+       "source": "kalkine.co.uk",
+       "published": "2026-12-11T04:48:00+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "The Trans-Saharan Gas Pipeline and Algeria’s newfound geopolitical confidence",
+       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0V0ZXh4X2toaG5hUThSM3gxb054elc4aGk1MlpBVk5icmFNTFBtQ05RRjRIUnFIZDR2RUQxTVJDdmpIZE9namVsS2dHQnNnTHZRaEhSMHBBVTRPN3kwMkhwaHNGZnJQaVhWQ2pXdE1YeFl1TXk1b1V2VjBVY0JmTm8zdjl4RGVkREVwZFRUTkpmdlhycnp4Q0ZzckV2ei1aYjEyMnlpUUNORUNqQTduTTczOXM?oc=5",
+       "source": "Table.Briefings",
+       "published": "2026-12-11T04:08:36+00:00",
+       "lang": "en",
+       "summary": "",
+       "preferred": false
+      },
+      {
+       "title": "Stoccaggi gas ai minimi in Germania, Weidel rilancia Nord Stream 2",
+       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jLU1KckJYUUZTbzdWb21pSlJ0OVpwSjZrV01BNHNINXRmYW9SRVVDOFpzMDZ0RjRyWXloZ1hYT3YtTXk4dWo5WTM5eFhQVjY1S3l6VGdHb1dkS1JHTDAwY1FXRVV5WmpxOXB2QThRaEJvQTk2RktBTEVfVndXZw?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-10T16:46:15+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Iran, scuole chiuse e razionamenti per risparmiare energia: “Manca la corrente anche ai semafori”",
+       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVk9pS2dKMXZ2UENuSXpmMXNMWkprNmJfWEhWOGFtOS1uSTdBT21yMmEtQ05jb3V1dExDY0ZLS24xajVxcGowLWM5Y3NHY2tiR2htMHktWXhjRzVDMzVmOXZueDI2d2hHTnB3Rko2Wmd5STJTYUI1TVo2ZDNLdTNxZV9vb0dTcVItbThUMnRRQkc5dHdEdjJfLXE0TkZicG12TFJz?oc=5",
+       "source": "la Repubblica",
+       "published": "2026-12-10T13:24:54+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Mercati 2027: restare investiti senza dipendere dal big tech. Opportunità su Europa, reti elettriche e bond",
+       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWjhxZ1pjVHRibUV4SXpmMXZlR1cybVRIS0VpcGZIVHJyNXJwSWVJb0ExcVFuLUpzbk5fcEFHRFMyYXdhbjdzRmM2cmVMTDliRUFQM213M1JwRklBc1B5UC1iSHlhUnhHc015Z2l0dGV2UWlsdFpibmhsZ0xqZG1xRng1Sy15OGJYVjdoQ0VoLXJfTjBhZTQ5SGxBVmhfbEpCUTIyR1hZN0ZXYU1mR1hlSk9TdktRYVZCYnRTODF1MnlYRUhYQm5aRWpyVzJVLUhJd1lzeA?oc=5",
+       "source": "Wall Street Italia",
+       "published": "2026-12-10T09:36:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      },
+      {
+       "title": "Guerra Iran, Trump: «Stiamo vincendo». E non esclude un nuovo attacco",
+       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEFaVHRzdXFydkFQSW5FcGI0VG9CUWRYNmgyQUdHTkVIaVFVc2NSOHZEZlRDWmoxcWZtWUkxVlJIOVlhX2Zfb3hjbl9JNDlUMVFKTnd1N2pwOWFsdEswbE9ub2hFMTFSQTNvXy1XSy05elBJOWh4WHRTYmYyVjlxV2N0NA?oc=5",
+       "source": "Il Politico Web",
+       "published": "2026-12-10T08:38:00+00:00",
+       "lang": "it",
+       "summary": "",
+       "preferred": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
