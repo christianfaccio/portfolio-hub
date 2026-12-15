@@ -1,5 +1,10 @@
 [
  {
+  "file": "2026-12-15-evening.json",
+  "date": "2026-12-15",
+  "edition": "evening"
+ },
+ {
   "file": "2026-12-14-morning.json",
   "date": "2026-12-14",
   "edition": "morning"
