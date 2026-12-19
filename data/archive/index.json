@@ -5,6 +5,11 @@
   "edition": "morning"
  },
  {
+  "file": "2026-12-19-evening.json",
+  "date": "2026-12-19",
+  "edition": "evening"
+ },
+ {
   "file": "2026-12-18-morning.json",
   "date": "2026-12-18",
   "edition": "morning"
