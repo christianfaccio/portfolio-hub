@@ -1,5 +1,10 @@
 [
  {
+  "file": "2027-01-01-morning.json",
+  "date": "2027-01-01",
+  "edition": "morning"
+ },
+ {
   "file": "2026-12-31-morning.json",
   "date": "2026-12-31",
   "edition": "morning"
@@ -247,16 +252,6 @@
  {
   "file": "2026-12-02-evening.json",
   "date": "2026-12-02",
-  "edition": "evening"
- },
- {
-  "file": "2026-12-01-morning.json",
-  "date": "2026-12-01",
-  "edition": "morning"
- },
- {
-  "file": "2026-12-01-evening.json",
-  "date": "2026-12-01",
   "edition": "evening"
  }
 ]
